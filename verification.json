@@ -1,0 +1,35 @@
+{
+  "test": "local HTTP under /repo/ (GitHub Pages project path simulation)",
+  "initial": {
+    "graph": {
+      "dongs": 426,
+      "hospitals": 42,
+      "links": 1139,
+      "layout": "geographic"
+    },
+    "summary": {
+      "total": 880958.59999994,
+      "cov": 777155.9999999646,
+      "gap": 103802.59999997541,
+      "coverage": 88.21708534317249,
+      "mean": 0.47675339113555665,
+      "unlocated": 502.7999999999998,
+      "active": 42,
+      "allocated": 42.00000000000038
+    }
+  },
+  "toggle": {
+    "active": 41,
+    "nodeSame": true,
+    "zoomSame": true
+  },
+  "legacyRoutes": [
+    "Seoul_Healthcare_Interactive (동단위) (1).html",
+    "Seoul_Healthcare_Interactive (동단위) (1).html",
+    "demo.html",
+    "공간지식그래프_인터랙티브데모.html",
+    "공간지식그래프_인터랙티브데모.html"
+  ],
+  "errors": [],
+  "badResponses": []
+}
